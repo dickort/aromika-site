@@ -1,18 +1,18 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-11T01:34:44.849476+00:00",
+  "updated_at": "2026-12-11T18:09:19.801067+00:00",
   "demo": false,
   "sources": {
     "aromika": {
       "status": "ok",
       "count": 49,
-      "last_success": "2026-12-11T01:34:31.703586+00:00",
+      "last_success": "2026-12-11T18:09:07.139326+00:00",
       "message": "Live discounted products detected."
     },
     "kaspi": {
       "status": "empty",
       "count": 0,
-      "last_success": "2026-12-11T01:34:44.849066+00:00",
+      "last_success": "2026-12-11T18:09:19.800606+00:00",
       "message": "Live scan completed; no discounted cards detected.",
       "merchant_id": "1359004"
     }
@@ -20,23 +20,13 @@
   "products": [
     {
       "source": "aromika",
-      "name": "Парфюм-кондиционер для белья Telmi 10.03 Чёрный перец, амбра и нероли",
+      "name": "Парфюм-кондиционер для белья Telmi 10.01 Бурбонская ваниль и табак",
       "brand": "",
       "old_price": 2500,
       "price": 1750,
       "discount": 30,
-      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/04.webp.webp",
-      "url": "https://aromika.shop/vse-tovary/parfyum-kondicioner-dlya-belya-telmi-10-03-chernyy-perec-ambra-i-neroli/"
-    },
-    {
-      "source": "aromika",
-      "name": "Парфюм-кондиционер для белья Telmi 10.03 Цитрус, ананас и кедр",
-      "brand": "",
-      "old_price": 2500,
-      "price": 1750,
-      "discount": 30,
-      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/03.webp.webp",
-      "url": "https://aromika.shop/vse-tovary/parfyum-kondicioner-dlya-belya-telmi-10-01-citrus-ananas-i-kedr/"
+      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/01.webp.webp",
+      "url": "https://aromika.shop/vse-tovary/parfyum-kondicioner-dlya-belya-telmi-10-01-burbonskaya-vanil-i-tabak/"
     },
     {
       "source": "aromika",
@@ -50,13 +40,23 @@
     },
     {
       "source": "aromika",
-      "name": "Парфюм-кондиционер для белья Telmi 10.01 Бурбонская ваниль и табак",
+      "name": "Парфюм-кондиционер для белья Telmi 10.03 Цитрус, ананас и кедр",
       "brand": "",
       "old_price": 2500,
       "price": 1750,
       "discount": 30,
-      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/01.webp.webp",
-      "url": "https://aromika.shop/vse-tovary/parfyum-kondicioner-dlya-belya-telmi-10-01-burbonskaya-vanil-i-tabak/"
+      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/03.webp.webp",
+      "url": "https://aromika.shop/vse-tovary/parfyum-kondicioner-dlya-belya-telmi-10-01-citrus-ananas-i-kedr/"
+    },
+    {
+      "source": "aromika",
+      "name": "Парфюм-кондиционер для белья Telmi 10.03 Чёрный перец, амбра и нероли",
+      "brand": "",
+      "old_price": 2500,
+      "price": 1750,
+      "discount": 30,
+      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/04.webp.webp",
+      "url": "https://aromika.shop/vse-tovary/parfyum-kondicioner-dlya-belya-telmi-10-03-chernyy-perec-ambra-i-neroli/"
     },
     {
       "source": "aromika",
