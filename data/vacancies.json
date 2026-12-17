@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "hh.kz/rss",
   "employer_id": "1009681",
-  "updated_at": "2026-12-16T23:11:19.002304+00:00",
-  "found": 3,
+  "updated_at": "2026-12-17T06:26:17.666308+00:00",
+  "found": 2,
   "items": [
     {
       "id": "137789612",
@@ -55,32 +55,6 @@
       },
       "alternate_url": "https://hh.kz/vacancy/139598968",
       "published_at": "2026-11-18T09:17:18.161+03:00",
-      "archived": false
-    },
-    {
-      "id": "139553575",
-      "name": "Продюсер контент-завода",
-      "area": {
-        "name": "Москва"
-      },
-      "salary": {
-        "currency": "KZT",
-        "gross": null,
-        "from": 100000,
-        "to": 100001
-      },
-      "experience": null,
-      "schedule": null,
-      "employment": null,
-      "employer": {
-        "id": "1009681",
-        "name": "ТК АРОМИКА"
-      },
-      "snippet": {
-        "responsibility": "Открытая вакансия компании ТК АРОМИКА в городе Москва. Подробные обязанности и условия доступны на hh.kz."
-      },
-      "alternate_url": "https://hh.kz/vacancy/139553575",
-      "published_at": "2026-11-17T06:26:11.408+03:00",
       "archived": false
     }
   ]
