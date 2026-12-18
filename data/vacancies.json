@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "hh.kz/rss",
   "employer_id": "1009681",
-  "updated_at": "2026-12-18T05:48:27.576484+00:00",
-  "found": 2,
+  "updated_at": "2026-12-18T13:13:46.313667+00:00",
+  "found": 1,
   "items": [
     {
       "id": "137789612",
@@ -29,32 +29,6 @@
       },
       "alternate_url": "https://hh.kz/vacancy/137789612",
       "published_at": "2026-11-24T12:06:57.698+03:00",
-      "archived": false
-    },
-    {
-      "id": "139598968",
-      "name": "Дизайнер",
-      "area": {
-        "name": "Костанай"
-      },
-      "salary": {
-        "currency": "KZT",
-        "gross": null,
-        "from": 250000,
-        "to": 300000
-      },
-      "experience": null,
-      "schedule": null,
-      "employment": null,
-      "employer": {
-        "id": "1009681",
-        "name": "ТК АРОМИКА"
-      },
-      "snippet": {
-        "responsibility": "Открытая вакансия компании ТК АРОМИКА в городе Костанай. Подробные обязанности и условия доступны на hh.kz."
-      },
-      "alternate_url": "https://hh.kz/vacancy/139598968",
-      "published_at": "2026-11-18T09:17:18.161+03:00",
       "archived": false
     }
   ]
