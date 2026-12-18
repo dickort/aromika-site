@@ -1,18 +1,18 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-17T22:08:56.520595+00:00",
+  "updated_at": "2026-12-18T01:39:36.084809+00:00",
   "demo": false,
   "sources": {
     "aromika": {
       "status": "ok",
-      "count": 50,
-      "last_success": "2026-12-17T22:08:43.253242+00:00",
+      "count": 48,
+      "last_success": "2026-12-18T01:39:21.592159+00:00",
       "message": "Live discounted products detected."
     },
     "kaspi": {
       "status": "empty",
       "count": 0,
-      "last_success": "2026-12-17T22:08:56.520147+00:00",
+      "last_success": "2026-12-18T01:39:36.084175+00:00",
       "message": "Live scan completed; no discounted cards detected.",
       "merchant_id": "1359004"
     }
@@ -87,26 +87,6 @@
       "discount": 20,
       "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/Aromika_CSSG_Grapes_800_2.webp.webp",
       "url": "https://aromika.shop/vse-tovary/gel-dlya-dusha-krem-mylo-2v1-aromika-vinogradnyy-muss-800-ml/"
-    },
-    {
-      "source": "aromika",
-      "name": "Кондиционеры Perefct в гранулах Релакс",
-      "brand": "",
-      "old_price": 2550,
-      "price": 2040,
-      "discount": 20,
-      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/GCND_Perfect_Rlx.webp.webp",
-      "url": "https://aromika.shop/vse-tovary/kondicionery-perefct-v-granulah-relaks/"
-    },
-    {
-      "source": "aromika",
-      "name": "Капсулы для стирки Prachka Black 45 шт",
-      "brand": "",
-      "old_price": 2601,
-      "price": 2081,
-      "discount": 20,
-      "image": "https://aromika.shop/images/thumbnails/240/290/detailed/138/Capsules_Prachka_Blak_Front.webp.webp",
-      "url": "https://aromika.shop/vse-tovary/kapsuly-dlya-stirki-prachka-black-45-sht/"
     },
     {
       "source": "aromika",
