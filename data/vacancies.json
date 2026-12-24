@@ -2,34 +2,7 @@
   "schema": 1,
   "source": "hh.kz/rss",
   "employer_id": "1009681",
-  "updated_at": "2026-12-24T00:40:50.128770+00:00",
-  "found": 1,
-  "items": [
-    {
-      "id": "137789612",
-      "name": "Водитель-дальнобойщик",
-      "area": {
-        "name": "Костанай"
-      },
-      "salary": {
-        "currency": "KZT",
-        "gross": null,
-        "from": 700000,
-        "to": 1000000
-      },
-      "experience": null,
-      "schedule": null,
-      "employment": null,
-      "employer": {
-        "id": "1009681",
-        "name": "ТК АРОМИКА"
-      },
-      "snippet": {
-        "responsibility": "Открытая вакансия компании ТК АРОМИКА в городе Костанай. Подробные обязанности и условия доступны на hh.kz."
-      },
-      "alternate_url": "https://hh.kz/vacancy/137789612",
-      "published_at": "2026-11-24T12:06:57.698+03:00",
-      "archived": false
-    }
-  ]
+  "updated_at": "2026-12-24T09:12:37.300985+00:00",
+  "found": 0,
+  "items": []
 }
