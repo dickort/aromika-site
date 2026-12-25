@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-24T19:57:46.755027+00:00",
+  "updated_at": "2026-12-25T00:11:09.194650+00:00",
   "demo": false,
   "sources": {
     "aromika": {
@@ -12,7 +12,7 @@
     "kaspi": {
       "status": "empty",
       "count": 0,
-      "last_success": "2026-12-24T19:57:46.754423+00:00",
+      "last_success": "2026-12-25T00:11:09.194123+00:00",
       "message": "Live scan completed; no discounted cards detected.",
       "merchant_id": "1359004"
     }
