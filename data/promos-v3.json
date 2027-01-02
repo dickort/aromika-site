@@ -1,18 +1,18 @@
 {
   "schema": 3,
-  "updated_at": "2027-01-01T23:37:21.684636+00:00",
+  "updated_at": "2027-01-02T06:06:06.664402+00:00",
   "demo": false,
   "sources": {
     "aromika": {
       "status": "ok",
       "count": 9,
-      "last_success": "2027-01-01T23:37:09.466844+00:00",
+      "last_success": "2027-01-02T06:05:53.095399+00:00",
       "message": "Live discounted products detected."
     },
     "kaspi": {
       "status": "empty",
       "count": 0,
-      "last_success": "2027-01-01T23:37:21.684505+00:00",
+      "last_success": "2027-01-02T06:06:06.664096+00:00",
       "message": "Live scan completed; no discounted cards detected.",
       "merchant_id": "1359004"
     }
